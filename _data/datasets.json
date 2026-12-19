@@ -1,0 +1,20 @@
+[
+  {
+    "title": "CortexBench: A Suite for Evaluating Structured Reasoning",
+    "slug": "cortex-bench",
+    "date": "2023-09-12",
+    "access": "public",
+    "version": "2.0.1",
+    "doi": "10.5281/zenodo.10000001",
+    "code": null
+  },
+  {
+    "title": "MosaicNER: A Cross-Lingual Named Entity Benchmark",
+    "slug": "mosaic-ner",
+    "date": "2025-01-22",
+    "access": "public",
+    "version": "0.9.0",
+    "doi": "10.5281/zenodo.10456789",
+    "code": "https://github.com/nextatlas20/mosaic-ner"
+  }
+]

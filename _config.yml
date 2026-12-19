@@ -1,0 +1,13 @@
+title: Helix Data Lab
+description: Datasets and benchmarks released by the Helix Data Lab
+url: https://helix-data-lab.example
+collections:
+  datasets:
+    output: true
+    permalink: /datasets/:name/
+defaults:
+  - scope:
+      path: ""
+      type: datasets
+    values:
+      layout: dataset
