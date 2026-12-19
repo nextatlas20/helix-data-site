@@ -6,7 +6,7 @@ category: dataset
 permalink: /datasets/orbit-trajectories/
 excerpt: 'A curated archive of low-earth-orbit trajectory traces with conjunction-event annotations.'
 date: 2025-04-17
-access: under review
+access: embargoed
 toolkit: orbit-trajectories
 citation: 'Okafor et al. (2025). "OrbitTrajectories: Satellite Trajectory Forecasting Data."'
 ---

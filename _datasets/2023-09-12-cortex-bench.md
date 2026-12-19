@@ -10,6 +10,7 @@ access: public
 toolkit: cortex-bench
 version: 2.0.1
 doi: 10.5281/zenodo.10000001
+code: 'https://github.com/nextatlas20/cortex-bench'
 citation: 'Okafor et al. (2023). "CortexBench: A Suite for Evaluating Structured Reasoning."'
 ---
 

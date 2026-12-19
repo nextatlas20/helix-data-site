@@ -6,8 +6,10 @@ category: benchmark
 permalink: /datasets/synthgrid/
 excerpt: 'A procedurally generated grid-world benchmark for probing spatial reasoning in vision-language models.'
 date: 2024-02-08
-access: under review
+access: public
 toolkit: synthgrid
+version: 1.2.0
+doi: 10.5281/zenodo.10551234
 citation: 'Okafor et al. (2024). "SynthGrid: A Synthetic Grid Benchmark for Spatial Reasoning."'
 ---
 

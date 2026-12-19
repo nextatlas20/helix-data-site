@@ -10,7 +10,6 @@ access: public
 toolkit: mosaic-ner
 version: 0.9.0
 doi: 10.5281/zenodo.10456789
-code: 'https://github.com/nextatlas20/mosaic-ner'
 citation: 'Okafor et al. (2025). "MosaicNER: A Cross-Lingual Named Entity Benchmark."'
 ---
 

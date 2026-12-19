@@ -6,7 +6,25 @@
     "access": "public",
     "version": "2.0.1",
     "doi": "10.5281/zenodo.10000001",
+    "code": "https://github.com/nextatlas20/cortex-bench"
+  },
+  {
+    "title": "SynthGrid: A Synthetic Grid Benchmark for Spatial Reasoning",
+    "slug": "synthgrid",
+    "date": "2024-02-08",
+    "access": "public",
+    "version": "1.2.0",
+    "doi": "10.5281/zenodo.10551234",
     "code": null
+  },
+  {
+    "title": "AtlasQA: Multilingual Question Answering at Scale",
+    "slug": "atlas-qa",
+    "date": "2024-11-03",
+    "access": "public",
+    "version": "1.0.0",
+    "doi": "10.5281/zenodo.11098765",
+    "code": "https://github.com/nextatlas20/atlas-qa"
   },
   {
     "title": "MosaicNER: A Cross-Lingual Named Entity Benchmark",
@@ -15,6 +33,15 @@
     "access": "public",
     "version": "0.9.0",
     "doi": "10.5281/zenodo.10456789",
-    "code": "https://github.com/nextatlas20/mosaic-ner"
+    "code": null
+  },
+  {
+    "title": "EchoBench: A Safety Evaluation Corpus for Conversational Agents",
+    "slug": "echo-safety",
+    "date": "2025-08-30",
+    "access": "public",
+    "version": "2.0.0",
+    "doi": "10.5281/zenodo.11500001",
+    "code": null
   }
 ]
